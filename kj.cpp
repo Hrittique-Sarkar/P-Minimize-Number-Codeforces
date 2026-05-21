@@ -14,10 +14,10 @@ int main(){
         if(x % 2 != 0){
             minCount = 0;
             i = N;
-        }
+        }     // if i=6(N) ,it means loop ends
         if(i < N){
             count = 0;
-            for(j = 0; j < N; j++){
+            for(j = 0; j < 64; j++){ // codeforse test on multiple test cases
                 if(x % 2 == 0){
                     x = x / 2;
                     count++;
@@ -31,3 +31,4 @@ int main(){
     cout << minCount << endl;
     return 0;
 }
+link:https://codeforces.com/group/MWSDmqGsZm/contest/219774/problem/P
